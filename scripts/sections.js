@@ -212,47 +212,6 @@
     });
   }
 
-  function initSolutionsFilter() {
-    const filterPills = document.querySelectorAll(".filter-pill");
-    const productsSection = document.getElementById("products");
-    const productsGrid = document.getElementById("productsGrid");
-    const lanSection = document.getElementById("lan-monitor");
-    const archSection = document.getElementById("architecture");
-    const ossSection = document.getElementById("open-source");
-
-    filterPills.forEach((pill) => {
-      pill.addEventListener("click", () => {
-        const filter = pill.getAttribute("data-filter");
-
-        filterPills.forEach((p) => {
-          const isCurrent = p === pill;
-          p.classList.toggle("is-active", isCurrent);
-          p.setAttribute("aria-selected", String(isCurrent));
-        });
-
-        if (filter === "all") {
-          productsGrid?.classList.remove("is-filtered-out");
-          lanSection?.classList.remove("is-filtered-out");
-          archSection?.classList.remove("is-filtered-out");
-          ossSection?.classList.remove("is-filtered-out");
-          if (productsSection) productsSection.style.paddingBottom = "";
-        } else if (filter === "commercial") {
-          productsGrid?.classList.remove("is-filtered-out");
-          lanSection?.classList.remove("is-filtered-out");
-          archSection?.classList.remove("is-filtered-out");
-          ossSection?.classList.add("is-filtered-out");
-          if (productsSection) productsSection.style.paddingBottom = "";
-        } else if (filter === "open-source") {
-          productsGrid?.classList.add("is-filtered-out");
-          lanSection?.classList.add("is-filtered-out");
-          archSection?.classList.add("is-filtered-out");
-          ossSection?.classList.remove("is-filtered-out");
-          if (productsSection) productsSection.style.paddingBottom = "32px";
-        }
-      });
-    });
-  }
-
   CCI.initSections = function () {
     renderSecondaryProducts();
     renderComparison();
@@ -260,6 +219,5 @@
     renderOpenSource();
     renderProcessSteps();
     initRkModuleTabs();
-    initSolutionsFilter();
   };
 })((window.CCI = window.CCI || {}));

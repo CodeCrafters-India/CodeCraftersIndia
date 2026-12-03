@@ -2294,6 +2294,138 @@ select {
   font-size: clamp(22px, 2.5vw, 28px);
 }
 
+/* ==========================================================================
+   Executive Home Overview Cards & Founder Teaser
+   ========================================================================== */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.overview-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+
+.overview-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.overview-blue {
+  border-top: 3px solid var(--blue-600);
+}
+
+.overview-teal {
+  border-top: 3px solid var(--emerald-500);
+}
+
+.overview-orange {
+  border-top: 3px solid var(--orange-500);
+}
+
+.overview-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.overview-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-blue {
+  background-color: var(--blue-50);
+  color: var(--blue-600);
+}
+
+.icon-teal {
+  background-color: var(--emerald-50);
+  color: var(--emerald-600);
+}
+
+.icon-orange {
+  background-color: var(--orange-50);
+  color: var(--orange-600);
+}
+
+.overview-card h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--navy-900);
+}
+
+.overview-card p {
+  margin: 0 0 16px;
+  font-size: 14.5px;
+  color: var(--slate-600);
+}
+
+.overview-points {
+  margin: 0 0 22px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13.5px;
+  color: var(--navy-800);
+  flex: 1;
+}
+
+.overview-link {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.link-blue { color: var(--blue-600); }
+.link-blue:hover { color: var(--blue-700); }
+.link-teal { color: var(--emerald-600); }
+.link-teal:hover { color: #087a5b; }
+.link-orange { color: var(--orange-600); }
+.link-orange:hover { color: #a64d10; }
+
+.founder-teaser-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--red-500);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.founder-teaser-copy p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--slate-600);
+}
+
+.founder-teaser-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
 /* Filter transition helpers */
 .is-filtered-out {
   display: none !important;
@@ -2317,7 +2449,12 @@ select {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .ecosystem-grid {
+  .ecosystem-grid,
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-teaser-card {
     grid-template-columns: 1fr;
   }
 

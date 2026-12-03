@@ -5,13 +5,12 @@
 (function (CCI) {
   "use strict";
 
-  function getNavItems(page) {
-    const isHome = page === "home";
+  function getNavItems() {
     return [
       { key: "products", label: "Products", href: "products.html" },
       { key: "open-source", label: "Open Source", href: "open-source.html" },
       { key: "services", label: "Services", href: "services.html" },
-      { key: "about", label: "About", href: isHome ? "#about" : "about.html" },
+      { key: "about", label: "About", href: "about.html" },
       { key: "contact", label: "Contact", href: "contact.html" }
     ];
   }
@@ -20,7 +19,7 @@
     const mount = document.getElementById("siteHeaderMount");
     if (!mount) return;
 
-    const navItems = getNavItems(page);
+    const navItems = getNavItems();
 
     const desktopLinks = navItems
       .map(
@@ -75,11 +74,9 @@
     initMobileNav();
   }
 
-  function renderFooter(page) {
+  function renderFooter() {
     const mount = document.getElementById("siteFooterMount");
     if (!mount) return;
-
-    const aboutHref = page === "home" ? "#about" : "index.html#about";
 
     mount.innerHTML = `
       <footer class="site-footer">
@@ -126,8 +123,7 @@
             <div class="footer-col">
               <h4>Company &amp; Connect</h4>
               <ul>
-                <li><a href="${aboutHref}">About &amp; Founder Story</a></li>
-                <li><a href="about.html">Company Profile</a></li>
+                <li><a href="about.html">About &amp; Founder Story</a></li>
                 <li><a href="https://wa.me/917744042203?text=Hello%20CodeCraftersIndia" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
                 <li><a href="mailto:rajkumarpatil2203@gmail.com?subject=Demo%20%26%20Automation%20Inquiry%20-%20CodeCraftersIndia">Email CodeCraftersIndia</a></li>
                 <li><a href="contact.html">Book a Free Demo</a></li>
@@ -174,6 +170,6 @@
   CCI.initLayout = function () {
     const page = document.body.getAttribute("data-page") || "home";
     renderHeader(page);
-    renderFooter(page);
+    renderFooter();
   };
 })((window.CCI = window.CCI || {}));
