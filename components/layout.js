@@ -87,7 +87,7 @@
                 <img src="CodeCrafters.png" alt="CodeCraftersIndia" class="footer-logo" width="32" height="32" />
                 <div>
                   <strong class="footer-brand-name">CodeCrafters<span class="brand-india">India</span></strong>
-                  <span class="footer-brand-sub">Solapur, Maharashtra, India</span>
+                  <span class="footer-brand-sub">Pandharpur, Dist. Solapur, Maharashtra</span>
                 </div>
               </div>
               <p class="footer-tagline">
