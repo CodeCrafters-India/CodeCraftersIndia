@@ -5,28 +5,37 @@
 (function (CCI) {
   "use strict";
 
-  const NAV_ITEMS = [
-    { key: "products", label: "Products", href: "products.html" },
-    { key: "lan-monitor", label: "LAN Monitor USP", href: "lan-monitor.html" },
-    { key: "open-source", label: "Open Source", href: "open-source.html" },
-    { key: "services", label: "Services", href: "services.html" },
-    { key: "about", label: "About Us", href: "about.html" },
-    { key: "contact", label: "Contact", href: "contact.html" }
-  ];
+  function getNavItems(page) {
+    const isHome = page === "home";
+    return [
+      { key: "products", label: "Products", href: "products.html" },
+      { key: "lan-monitor", label: "LAN Monitor USP", href: "lan-monitor.html" },
+      { key: "open-source", label: "Open Source", href: "open-source.html" },
+      { key: "services", label: "Services", href: "services.html" },
+      { key: "about", label: "About", href: isHome ? "#about" : "about.html" },
+      { key: "contact", label: "Contact", href: "contact.html" }
+    ];
+  }
 
   function renderHeader(page) {
     const mount = document.getElementById("siteHeaderMount");
     if (!mount) return;
 
-    const desktopLinks = NAV_ITEMS.map(
-      (item) =>
-        `<a href="${item.href}" class="nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
-    ).join("");
+    const navItems = getNavItems(page);
 
-    const mobileLinks = NAV_ITEMS.map(
-      (item) =>
-        `<a href="${item.href}" class="mobile-nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
-    ).join("");
+    const desktopLinks = navItems
+      .map(
+        (item) =>
+          `<a href="${item.href}" class="nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
+      )
+      .join("");
+
+    const mobileLinks = navItems
+      .map(
+        (item) =>
+          `<a href="${item.href}" class="mobile-nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
+      )
+      .join("");
 
     mount.innerHTML = `
       <div class="top-utility-bar">
@@ -37,10 +46,11 @@
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                 <polyline points="9 12 11 14 15 10"></polyline>
               </svg>
-              MSME Udyam: <code class="mono-code">UDYAM-MH-32-0313215</code>
+              <!-- MSME Udyam registration number -->
+              Govt. of India MSME Registered (Udyam: <code class="mono-code">UDYAM-MH-32-0313215</code>)
             </span>
             <span class="utility-sep" aria-hidden="true">|</span>
-            <span class="utility-item">Maharashtra, India</span>
+            <span class="utility-item">Solapur, Maharashtra</span>
           </div>
           <div class="utility-right">
             <a href="tel:+917744042203" class="utility-link">+91 77440 42203</a>
@@ -88,9 +98,11 @@
     initMobileNav();
   }
 
-  function renderFooter() {
+  function renderFooter(page) {
     const mount = document.getElementById("siteFooterMount");
     if (!mount) return;
+
+    const aboutHref = page === "home" ? "#about" : "index.html#about";
 
     mount.innerHTML = `
       <footer class="site-footer">
@@ -101,14 +113,15 @@
                 <img src="CodeCrafters.png" alt="CodeCraftersIndia" class="footer-logo" width="32" height="32" />
                 <div>
                   <strong class="footer-brand-name">CodeCraftersIndia</strong>
-                  <span class="footer-brand-sub">Maharashtra, India</span>
+                  <span class="footer-brand-sub">Solapur, Maharashtra, India</span>
                 </div>
               </div>
               <p class="footer-tagline">
                 Smart Offline-First, LAN-Enabled &amp; Open-Source Software Built for Indian Businesses and Power Users.
               </p>
               <div class="footer-udyam-pill">
-                <span>MSME Udyam Reg:</span>
+                <!-- MSME Udyam registration number -->
+                <span>Govt. of India MSME (Udyam):</span>
                 <code class="mono-code">UDYAM-MH-32-0313215</code>
               </div>
             </div>
@@ -136,7 +149,8 @@
             <div class="footer-col">
               <h4>Company &amp; Connect</h4>
               <ul>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="${aboutHref}">About &amp; Founder Story</a></li>
+                <li><a href="about.html">Company Profile</a></li>
                 <li><a href="https://wa.me/917744042203" target="_blank" rel="noopener noreferrer">WhatsApp: +91 77440 42203</a></li>
                 <li><a href="mailto:rajkumarpatil2203@gmail.com">rajkumarpatil2203@gmail.com</a></li>
                 <li><a href="contact.html">Book a Free Demo</a></li>
@@ -183,6 +197,6 @@
   CCI.initLayout = function () {
     const page = document.body.getAttribute("data-page") || "home";
     renderHeader(page);
-    renderFooter();
+    renderFooter(page);
   };
 })((window.CCI = window.CCI || {}));
