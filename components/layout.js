@@ -128,8 +128,8 @@
               <ul>
                 <li><a href="${aboutHref}">About &amp; Founder Story</a></li>
                 <li><a href="about.html">Company Profile</a></li>
-                <li><a href="https://wa.me/917744042203" target="_blank" rel="noopener noreferrer">WhatsApp: +91 77440 42203</a></li>
-                <li><a href="mailto:rajkumarpatil2203@gmail.com">rajkumarpatil2203@gmail.com</a></li>
+                <li><a href="https://wa.me/917744042203?text=Hello%20CodeCraftersIndia" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
+                <li><a href="mailto:rajkumarpatil2203@gmail.com?subject=Demo%20%26%20Automation%20Inquiry%20-%20CodeCraftersIndia">Email CodeCraftersIndia</a></li>
                 <li><a href="contact.html">Book a Free Demo</a></li>
               </ul>
             </div>
