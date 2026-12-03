@@ -9,7 +9,6 @@
     const isHome = page === "home";
     return [
       { key: "products", label: "Products", href: "products.html" },
-      { key: "lan-monitor", label: "LAN Monitor USP", href: "lan-monitor.html" },
       { key: "open-source", label: "Open Source", href: "open-source.html" },
       { key: "services", label: "Services", href: "services.html" },
       { key: "about", label: "About", href: isHome ? "#about" : "about.html" },
@@ -130,7 +129,7 @@
               <h4>Commercial Solutions</h4>
               <ul>
                 <li><a href="products.html">Products Overview</a></li>
-                <li><a href="lan-monitor.html">LAN Monitor USP</a></li>
+                <li><a href="products.html#lan-monitor">RK LabCore &amp; LAN Monitor</a></li>
                 <li><a href="https://play.google.com/store/apps/details?id=com.codecraftersindia.ebilling" target="_blank" rel="noopener noreferrer">e-Billing &amp; POS (Google Play)</a></li>
                 <li><a href="services.html">Implementation &amp; Services</a></li>
               </ul>

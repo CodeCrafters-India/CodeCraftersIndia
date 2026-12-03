@@ -2128,6 +2128,29 @@ select {
   gap: 12px;
 }
 
+/* Embedded LAN Monitor Showcase inside Products Page */
+.lan-monitor-embedded {
+  grid-column: 1 / -1;
+  background-color: var(--slate-50);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.lan-embedded-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.lan-embedded-copy .section-title {
+  font-size: clamp(22px, 2.5vw, 28px);
+}
+
 /* Filter transition helpers */
 .is-filtered-out {
   display: none !important;
@@ -2140,6 +2163,7 @@ select {
   .hero-grid,
   .about-hero-grid,
   .about-story-grid,
+  .lan-embedded-hero,
   .product-featured,
   .contact-grid {
     grid-template-columns: 1fr;

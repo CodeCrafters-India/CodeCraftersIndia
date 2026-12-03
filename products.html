@@ -68,7 +68,7 @@
 
               <div class="card-actions">
                 <a href="contact.html?preset=Lab%20Software%20%2F%20LAN%20Monitor" class="btn btn-primary btn-md">Book RK LabCore Demo</a>
-                <a href="lan-monitor.html" class="btn btn-ghost btn-md">Inspect LAN Monitor USP</a>
+                <a href="#lan-monitor" class="btn btn-ghost btn-md">Inspect Live LAN Monitor</a>
               </div>
             </div>
 
@@ -104,6 +104,122 @@
               </div>
             </div>
           </article>
+
+          <!-- RK LabCore Signature Feature: Live LAN Monitor & Before/After -->
+          <div class="lan-monitor-embedded" id="lan-monitor">
+            <div class="lan-embedded-hero">
+              <div class="lan-embedded-copy">
+                <span class="section-kicker">RK LabCore Signature USP</span>
+                <h2 class="section-title">LAN Monitor: Direct Analyzer Capture Over Your Lab Network</h2>
+                <p class="section-desc">
+                  Instead of snapping phone photos of analyzer screens and typing 20+ CBC or biochemistry parameters manually, RK LabCore listens on your local subnet and imports verified readings in seconds.
+                </p>
+                <div class="hero-assurance" style="margin-top: 20px;">
+                  <div class="assurance-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>ASTM E1381 / E1394 &amp; HL7</span>
+                  </div>
+                  <div class="assurance-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Multi-desk local browser sync</span>
+                  </div>
+                  <div class="assurance-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>Works 100% offline</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Live LAN Monitor Simulator -->
+              <div class="monitor-window" role="region" aria-label="Live LAN Monitor Interactive Preview">
+                <div class="monitor-titlebar">
+                  <div class="monitor-window-left">
+                    <div class="window-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="monitor-window-title">
+                      <span>RK LabCore — LAN Monitor</span>
+                    </div>
+                  </div>
+                  <div class="monitor-status-group">
+                    <span class="status-pill status-connected" id="streamStatusBadge">
+                      <span class="pulse-dot" aria-hidden="true"></span>
+                      <span id="streamStatusText">CONNECTED</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="monitor-toolbar">
+                  <div class="endpoint-info">
+                    <span class="mono-label">TCP/IP ASTM</span>
+                    <code class="mono-code">192.168.1.42:5100</code>
+                    <span class="mono-divider">•</span>
+                    <span class="analyzer-name" id="analyzerName">Hematology 5-Part</span>
+                  </div>
+                  <div class="toolbar-controls">
+                    <button type="button" class="ctrl-btn" id="toggleStreamBtn" aria-pressed="false">Pause</button>
+                    <button type="button" class="ctrl-btn" id="nextSampleBtn">Next Packet</button>
+                  </div>
+                </div>
+
+                <div class="sample-header">
+                  <div>
+                    <span class="sample-label">Active Sample ID (Simulated Preview)</span>
+                    <div class="sample-id-row">
+                      <strong class="sample-id" id="sampleId">SMP-26041</strong>
+                      <span class="sample-patient" id="samplePatient">CBC Panel • Ward / OPD</span>
+                    </div>
+                  </div>
+                  <div class="sample-meta">
+                    <span class="sample-label">Captured</span>
+                    <span class="mono-code" id="sampleTime">09:40:12 IST</span>
+                  </div>
+                </div>
+
+                <div class="param-table-wrap">
+                  <table class="param-table">
+                    <thead>
+                      <tr>
+                        <th>Parameter</th>
+                        <th class="num-col">Result</th>
+                        <th>Unit</th>
+                        <th>Ref. Range</th>
+                        <th class="flag-col">Flag</th>
+                      </tr>
+                    </thead>
+                    <tbody id="paramTableBody"></tbody>
+                  </table>
+                </div>
+
+                <div class="packet-stream-box">
+                  <div class="packet-stream-header">
+                    <span>Live Analyzer Packet Stream</span>
+                    <span class="mono-code" id="packetCounter">PKT #0142</span>
+                  </div>
+                  <div class="packet-log" id="packetLog" aria-live="polite"></div>
+                </div>
+
+                <div class="monitor-footer">
+                  <div class="dispatch-status" id="dispatchStatus">
+                    Ready for instant PDF &amp; WhatsApp dispatch
+                  </div>
+                  <button type="button" class="btn btn-emerald btn-sm" id="generateReportBtn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                    </svg>
+                    1-Click PDF &amp; WhatsApp
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lan-embedded-compare">
+              <div class="comparison-grid" id="comparisonGridMount"></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -145,6 +261,7 @@
   <script defer src="components/layout.js"></script>
   <script defer src="scripts/data.js"></script>
   <script defer src="scripts/sections.js"></script>
+  <script defer src="scripts/lan-monitor.js"></script>
   <script defer src="scripts/main.js"></script>
 </body>
 </html>
