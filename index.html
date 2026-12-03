@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeCraftersIndia — Offline-First, LAN-Enabled &amp; Open-Source Software</title>
+  <meta name="description" content="Smart offline-first, LAN-enabled desktop &amp; local web software built in Maharashtra, India for pathology labs, retail stores, and power users." />
+  <link rel="icon" href="CodeCrafters.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="CodeCraftersIndia Home">
+        <img src="CodeCrafters.png" alt="CodeCraftersIndia Logo" class="brand-logo" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-name">CodeCraftersIndia</span>
+          <span class="brand-meta">
+            <svg class="icon-inline" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            Maharashtra, India
+          </span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#lan-monitor" class="nav-link">LAN Monitor USP</a>
+        <a href="#open-source" class="nav-link">Open Source</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Book a Free Demo</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#products" class="mobile-nav-link">Products</a>
+        <a href="#lan-monitor" class="mobile-nav-link">LAN Monitor USP</a>
+        <a href="#open-source" class="mobile-nav-link">Open Source</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-full">Book a Free Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section grid-surface">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="badge badge-neutral">
+              <span class="dot dot-emerald" aria-hidden="true"></span>
+              Offline-First • Local LAN • Open Source
+            </span>
+            <span class="mono-meta">Based in Maharashtra, India</span>
+          </div>
+
+          <h1 class="hero-title">Stop Manual Data Entry. Automate Your Lab &amp; Business Operations.</h1>
+
+          <p class="hero-subtitle">
+            Custom desktop &amp; LAN-ready software built by CodeCraftersIndia—featuring real-time machine interfacing, automated WhatsApp &amp; Email reporting, offline reliability, and open-source desktop tools.
+          </p>
+
+          <p class="hero-tagline">
+            Smart Offline-First, LAN-Enabled &amp; Open-Source Software Built for Indian Businesses and Power Users.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Request Live Demo
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#products" class="btn btn-secondary btn-lg">Explore Products &amp; Open Source</a>
+          </div>
+
+          <dl class="hero-pillars" aria-label="Core engineering principles">
+            <div class="pillar-item">
+              <dt>Architecture</dt>
+              <dd>Zero-lag Desktop + LAN Web</dd>
+            </div>
+            <div class="pillar-item">
+              <dt>Connectivity</dt>
+              <dd>100% Offline-First Operation</dd>
+            </div>
+            <div class="pillar-item">
+              <dt>Lock-In</dt>
+              <dd>No Forced Monthly Cloud Fees</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Live LAN Monitor UI Preview -->
+        <div class="hero-visual">
+          <div class="monitor-window" role="region" aria-label="Live LAN Monitor Interactive Preview">
+            <div class="monitor-titlebar">
+              <div class="monitor-window-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                <span>RK LabCore — LAN Monitor</span>
+              </div>
+              <div class="monitor-status-group">
+                <span class="status-pill status-connected" id="streamStatusBadge">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span id="streamStatusText">CONNECTED</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="monitor-toolbar">
+              <div class="endpoint-info">
+                <span class="mono-label">TCP/IP ASTM</span>
+                <code class="mono-code">192.168.1.42:5100</code>
+                <span class="mono-divider">•</span>
+                <span class="analyzer-name" id="analyzerName">Hematology 5-Part</span>
+              </div>
+              <div class="toolbar-controls">
+                <button type="button" class="ctrl-btn" id="toggleStreamBtn" aria-pressed="false" title="Pause or resume simulated feed">
+                  Pause
+                </button>
+                <button type="button" class="ctrl-btn" id="nextSampleBtn" title="Simulate next analyzer packet">
+                  Next Packet
+                </button>
+              </div>
+            </div>
+
+            <!-- Active Captured Sample Summary -->
+            <div class="sample-header">
+              <div>
+                <span class="sample-label">Active Sample ID</span>
+                <div class="sample-id-row">
+                  <strong class="sample-id" id="sampleId">SMP-26041</strong>
+                  <span class="sample-patient" id="samplePatient">CBC Panel • Ward / OPD</span>
+                </div>
+              </div>
+              <div class="sample-meta">
+                <span class="sample-label">Captured</span>
+                <span class="mono-code" id="sampleTime">09:40:12 IST</span>
+              </div>
+            </div>
+
+            <!-- Parameter Readings Table -->
+            <div class="param-table-wrap">
+              <table class="param-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th class="num-col">Result</th>
+                    <th>Unit</th>
+                    <th>Ref. Range</th>
+                    <th class="flag-col">Flag</th>
+                  </tr>
+                </thead>
+                <tbody id="paramTableBody">
+                  <!-- Populated by app.js -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Live Raw ASTM Packet Ticker -->
+            <div class="packet-stream-box">
+              <div class="packet-stream-header">
+                <span>Live Analyzer Packet Stream</span>
+                <span class="mono-code" id="packetCounter">PKT #0142</span>
+              </div>
+              <div class="packet-log" id="packetLog" aria-live="polite">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <!-- One-click Report Action Bar -->
+            <div class="monitor-footer">
+              <div class="dispatch-status" id="dispatchStatus">
+                Ready for instant PDF &amp; WhatsApp dispatch
+              </div>
+              <button type="button" class="btn btn-emerald btn-sm" id="generateReportBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+                1-Click PDF &amp; WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Commercial Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-intro">
+            <span class="section-kicker">Commercial Software</span>
+            <h2 class="section-title">Built for Daily Speed on Your Local Network</h2>
+            <p class="section-desc">
+              Dependable applications engineered to eliminate manual typing, run without internet dependency, and give Indian businesses full ownership of their data.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter solutions">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Solutions</button>
+            <button type="button" class="filter-pill" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+            <button type="button" class="filter-pill" data-filter="open-source" role="tab" aria-selected="false">Open Source</button>
+          </div>
+        </div>
+
+        <div class="products-layout" id="productsGrid">
+          <!-- Featured Card: RK LabCore -->
+          <article class="card product-card product-featured" data-category="commercial">
+            <div class="product-card-main">
+              <div class="card-top-meta">
+                <span class="badge badge-blue">Flagship Lab Software</span>
+                <span class="badge badge-emerald">
+                  <span class="dot dot-emerald" aria-hidden="true"></span>
+                  LAN Monitor Included
+                </span>
+              </div>
+
+              <h3 class="card-title">RK LabCore — Pathology &amp; Diagnostic Lab Software</h3>
+              <p class="card-lead">
+                Complete diagnostic workflow software with direct machine interfacing—built for pathology labs and clinics across India.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Signature LAN Monitor:</strong> Direct ASTM / TCP-IP live data capture from hematology &amp; biochemistry analyzers with zero manual typing from machine screens.</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Dual Desktop + Local LAN Web Access:</strong> Run on the main lab PC and access live reports from reception, billing desks, or the owner's phone over local Wi-Fi.</span>
+                </li>
+                <li>
+                  <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Instant PDF &amp; 1-Click Delivery:</strong> Automatic abnormal value flags with crisp formatted PDF generation and 1-click WhatsApp &amp; Email patient dispatch.</span>
+                </li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="#contact" class="btn btn-primary btn-md" data-preset="Lab Software / LAN Monitor">Book RK LabCore Demo</a>
+                <a href="#lan-monitor" class="btn btn-ghost btn-md">Compare Before vs. After</a>
+              </div>
+            </div>
+
+            <!-- Interactive Module Inspector inside RK LabCore -->
+            <div class="product-inspector" aria-label="RK LabCore Module Explorer">
+              <div class="inspector-tabs" role="tablist" aria-label="RK LabCore capabilities">
+                <button type="button" class="inspector-tab is-active" data-module="lan" role="tab" aria-selected="true">LAN Monitor</button>
+                <button type="button" class="inspector-tab" data-module="network" role="tab" aria-selected="false">Local LAN Web</button>
+                <button type="button" class="inspector-tab" data-module="reports" role="tab" aria-selected="false">PDF &amp; WhatsApp</button>
+              </div>
+              <div class="inspector-panel" id="rkInspectorPanel">
+                <!-- Populated / updated by app.js -->
+                <div class="inspector-head">
+                  <span class="mono-code">Module 01 // ASTM Listener</span>
+                  <span class="badge badge-emerald-soft">Zero Manual Typing</span>
+                </div>
+                <p class="inspector-desc">
+                  Listens directly on your local subnet for analyzer output packets (Mindray, Erba, Sysmex, Horiba compatible protocols) and maps every CBC or biochemistry parameter into the patient sample record automatically.
+                </p>
+                <div class="inspector-specs">
+                  <div class="spec-row">
+                    <span>Protocol</span>
+                    <code>ASTM E1381 / E1394 • HL7 over TCP/IP</code>
+                  </div>
+                  <div class="spec-row">
+                    <span>Capture Latency</span>
+                    <code>&lt; 1 second on machine print/send</code>
+                  </div>
+                  <div class="spec-row">
+                    <span>Internet Needed</span>
+                    <code>None (100% Local LAN)</code>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: e-Billing & POS Suite -->
+          <article class="card product-card" data-category="commercial">
+            <div class="card-top-meta">
+              <span class="badge badge-blue">Retail &amp; Distribution</span>
+              <span class="mono-meta">Offline-First</span>
+            </div>
+            <h3 class="card-title">e-Billing &amp; POS Suite</h3>
+            <p class="card-lead">
+              High-speed billing, stock control, and customer credit management built for Indian shopkeepers, pharmacies, and wholesale distributors.
+            </p>
+            <ul class="feature-list compact">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Fast GST-ready invoicing (thermal &amp; A4 print formats)</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Real-time inventory tracking with low-stock &amp; expiry alerts</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Customer udhaar / ledger tracking with instant balance summaries</span>
+              </li>
+            </ul>
+            <div class="card-actions">
+              <a href="#contact" class="btn btn-secondary btn-md" data-preset="Billing & POS">Request POS Demo</a>
+            </div>
+          </article>
+
+          <!-- Product 3: Custom AI & Workflow Automation -->
+          <article class="card product-card" data-category="commercial">
+            <div class="card-top-meta">
+              <span class="badge badge-blue">Bespoke Engineering</span>
+              <span class="mono-meta">Python / FastAPI</span>
+            </div>
+            <h3 class="card-title">Custom AI &amp; Workflow Automation</h3>
+            <p class="card-lead">
+              Tailored desktop and local-server software engineered around your existing spreadsheets, hardware, and daily operational bottlenecks.
+            </p>
+            <ul class="feature-list compact">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Tailored Python / FastAPI desktop tools &amp; local dashboards</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Automated WhatsApp &amp; CRM lead follow-up pipelines</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Clean legacy database migration from old Access, Excel, or FoxPro systems</span>
+              </li>
+            </ul>
+            <div class="card-actions">
+              <a href="#contact" class="btn btn-secondary btn-md" data-preset="Custom Desktop/Web App">Discuss Custom Build</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated "Why LAN Monitor Matters" Section -->
+    <section class="section section-tinted grid-surface-subtle" id="lan-monitor">
+      <div class="container">
+        <div class="section-intro centered-intro">
+          <span class="section-kicker">Core Technical USP</span>
+          <h2 class="section-title">Why LAN Monitor Matters</h2>
+          <p class="section-desc">
+            Most diagnostic labs still waste hours photographing analyzer screens and re-typing numbers by hand. Direct LAN interfacing removes the bottleneck completely.
+          </p>
+        </div>
+
+        <div class="comparison-shell">
+          <div class="comparison-grid">
+            <!-- Before Column -->
+            <div class="compare-card compare-old">
+              <div class="compare-header">
+                <span class="compare-tag tag-old">Before</span>
+                <h3>Old Legacy Software</h3>
+                <p>Manual transcription and isolated single-computer workflows.</p>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <span class="compare-icon icon-cross" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  </span>
+                  <div>
+                    <strong>Manual photo-taking of analyzer screens</strong>
+                    <span>Technicians snap phone photos or print thermal slips just to copy readings.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-cross" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  </span>
+                  <div>
+                    <strong>Typing 20+ parameters by hand</strong>
+                    <span>Every CBC or biochemistry report consumes minutes of repetitive manual entry.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-cross" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  </span>
+                  <div>
+                    <strong>High human error risk</strong>
+                    <span>Decimal shifts and swapped patient digits lead to costly re-checks and delays.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-cross" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  </span>
+                  <div>
+                    <strong>Single-PC lock-in</strong>
+                    <span>Reception and billing staff cannot view or print reports without walking to the lab PC.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- After Column -->
+            <div class="compare-card compare-new">
+              <div class="compare-header">
+                <span class="compare-tag tag-new">After</span>
+                <h3>CodeCraftersIndia Solution</h3>
+                <p>Automated ASTM/TCP-IP capture across your entire local lab network.</p>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <span class="compare-icon icon-check" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <div>
+                    <strong>Direct live LAN capture in seconds</strong>
+                    <span>Results stream straight from the analyzer Ethernet port into RK LabCore automatically.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-check" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <div>
+                    <strong>Zero transcription errors</strong>
+                    <span>Exact machine values and units land cleanly with automatic abnormal range flags.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-check" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <div>
+                    <strong>Instant multi-desk browser access on local network</strong>
+                    <span>Approve on the main workstation, print at reception, or verify from the owner's phone on Wi-Fi.</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="compare-icon icon-check" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <div>
+                    <strong>Works 100% without internet</strong>
+                    <span>Zero broadband outages, zero cloud lag—your lab keeps running through any ISP downtime.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Projects Section -->
+    <section class="section section-dark" id="open-source">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-intro">
+            <span class="section-kicker kicker-violet">Built for the Community</span>
+            <h2 class="section-title text-light">Open Source Desktop Utilities</h2>
+            <p class="section-desc text-light-muted">
+              Alongside commercial lab and business systems, CodeCraftersIndia builds and maintains lightweight, zero-bloat open-source tools for developers and Windows power users.
+            </p>
+          </div>
+          <a href="https://github.com/CodeCrafters-India" target="_blank" rel="noopener noreferrer" class="btn btn-dark-outline btn-md">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+            CodeCraftersIndia on GitHub
+          </a>
+        </div>
+
+        <div class="oss-grid" id="ossGrid">
+          <!-- Open Source Project 1: Soniq Max -->
+          <article class="oss-card" data-category="open-source">
+            <div class="oss-card-header">
+              <div class="oss-badges">
+                <span class="badge badge-violet">Open Source • Audio / Media Utility</span>
+                <span class="badge badge-github">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  GitHub
+                </span>
+              </div>
+              <div class="oss-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="oss-title">Soniq Max</h3>
+            <p class="oss-desc">
+              High-clarity desktop audio enhancement and sound control utility engineered for crisp playback, custom EQ tuning, and lightweight system performance.
+            </p>
+
+            <div class="oss-meta-strip">
+              <span>Custom EQ Profiles</span>
+              <span>•</span>
+              <span>Low-Overhead Playback</span>
+              <span>•</span>
+              <span>Desktop Utility</span>
+            </div>
+
+            <div class="oss-actions">
+              <a href="https://github.com/Rajkumsr/Soniq-Max" target="_blank" rel="noopener noreferrer" class="btn btn-oss-primary btn-md">
+                View on GitHub
+              </a>
+              <a href="https://github.com/Rajkumsr/Soniq-Max/releases" target="_blank" rel="noopener noreferrer" class="btn btn-oss-secondary btn-md">
+                Download Release
+              </a>
+            </div>
+          </article>
+
+          <!-- Open Source Project 2: WindowsOptimizer -->
+          <article class="oss-card" data-category="open-source">
+            <div class="oss-card-header">
+              <div class="oss-badges">
+                <span class="badge badge-violet">Open Source • Windows System Utility</span>
+                <span class="badge badge-github">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  GitHub
+                </span>
+              </div>
+              <div class="oss-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+            </div>
+
+            <h3 class="oss-title">WindowsOptimizer</h3>
+            <p class="oss-desc">
+              Lightweight Windows performance tuning and cleanup utility designed to declutter background bloat, optimize startup services, and keep lab and office PCs running smoothly.
+            </p>
+
+            <div class="oss-meta-strip">
+              <span>Startup Service Control</span>
+              <span>•</span>
+              <span>Bloat Cleanup</span>
+              <span>•</span>
+              <span>Lab &amp; Office PC Ready</span>
+            </div>
+
+            <div class="oss-actions">
+              <a href="https://github.com/Rajkumsr/WindowsOptimizationSoftware" target="_blank" rel="noopener noreferrer" class="btn btn-oss-primary btn-md">
+                View on GitHub
+              </a>
+              <a href="https://github.com/Rajkumsr/WindowsOptimizationSoftware/releases" target="_blank" rel="noopener noreferrer" class="btn btn-oss-secondary btn-md">
+                Download Release
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work (3-Step Process) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-intro centered-intro">
+          <span class="section-kicker">How We Work</span>
+          <h2 class="section-title">From First Demo to Running on Your Network</h2>
+          <p class="section-desc">
+            Direct collaboration with the engineers building your software—with zero middlemen and zero disruption to daily business.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <div class="step-num mono-code">01</div>
+            <h3 class="step-title">Live Demo &amp; Workflow Audit</h3>
+            <p class="step-desc">
+              See live machine capture and workflow automation tailored to your exact setup, analyzer models, and billing structure.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-num mono-code">02</div>
+            <h3 class="step-title">Seamless Migration &amp; Setup</h3>
+            <p class="step-desc">
+              We migrate your old test/billing records cleanly with zero downtime and configure local LAN access across all desks.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-num mono-code">03</div>
+            <h3 class="step-title">Training &amp; Local Support</h3>
+            <p class="step-desc">
+              Fast onboarding for your staff with direct developer support—remote or on-site across Maharashtra.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact & Demo Request Section -->
+    <section class="section section-tinted grid-surface-subtle" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">Get Started</span>
+          <h2 class="section-title">Book a Live Demo or Custom Consultation</h2>
+          <p class="section-desc">
+            Tell us about your diagnostic lab, retail store, or custom automation requirement. We respond directly with a practical walkthrough tailored to your workflow.
+          </p>
+
+          <div class="quick-contact-cards">
+            <a href="https://wa.me/919999999999?text=Hello%20CodeCraftersIndia%2C%20I%20would%20like%20to%20book%20a%20live%20demo." target="_blank" rel="noopener noreferrer" class="quick-action-card">
+              <div class="quick-icon quick-icon-emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Chat on WhatsApp</strong>
+                <span>Fastest response for lab &amp; POS demos</span>
+              </div>
+            </a>
+
+            <a href="mailto:contact@codecraftersindia.in?subject=Demo%20%26%20Automation%20Inquiry%20-%20CodeCraftersIndia" class="quick-action-card">
+              <div class="quick-icon quick-icon-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <strong>Email CodeCraftersIndia</strong>
+                <span>contact@codecraftersindia.in</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="location-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Serving diagnostic labs, clinics &amp; enterprises from Maharashtra, India</span>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="demoForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="fullName">Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Rajesh Kulkarni" autocomplete="name" required />
+                <span class="field-error" id="err-fullName"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="businessName">Business / Lab Name <span class="req">*</span></label>
+                <input type="text" id="businessName" name="businessName" placeholder="e.g. Sai Pathology Lab" autocomplete="organization" required />
+                <span class="field-error" id="err-businessName"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="city">City <span class="req">*</span></label>
+                <input type="text" id="city" name="city" placeholder="e.g. Pune / Nashik / Nagpur" autocomplete="address-level2" required />
+                <span class="field-error" id="err-city"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone / WhatsApp Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +91 98230 12345" autocomplete="tel" required />
+                <span class="field-error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="automationType">What do you want to automate? <span class="req">*</span></label>
+              <select id="automationType" name="automationType" required>
+                <option value="">Select a solution</option>
+                <option value="Lab Software / LAN Monitor">Lab Software / LAN Monitor</option>
+                <option value="Billing & POS">Billing &amp; POS</option>
+                <option value="Custom Desktop/Web App">Custom Desktop/Web App</option>
+                <option value="Legacy Data Migration">Legacy Data Migration</option>
+                <option value="Open Source Collaboration">Open Source Collaboration</option>
+              </select>
+              <span class="field-error" id="err-automationType"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full">Request Free Live Demo</button>
+          </form>
+
+          <!-- Instant Confirmation State -->
+          <div class="form-confirmation" id="formConfirmation" hidden role="status" aria-live="polite">
+            <div class="confirm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Demo Request Recorded</h3>
+            <p id="confirmSummary"></p>
+            <div class="confirm-actions">
+              <a href="#" id="confirmWhatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-md">
+                Send Details on WhatsApp Now
+              </a>
+              <button type="button" class="btn btn-secondary btn-md" id="resetFormBtn">Submit Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="CodeCrafters.png" alt="CodeCraftersIndia" class="footer-logo" width="28" height="28" />
+        <span>&copy; 2026 CodeCraftersIndia. Built in India for Indian Businesses &amp; Open Source.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Products</a>
+        <a href="#lan-monitor">LAN Monitor USP</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
