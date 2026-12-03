@@ -1,10 +1,11 @@
 /* ==========================================================================
    CodeCraftersIndia — Enterprise Design System & Layout
-   Palette: Deep Navy #0F172A | Electric Blue #2563EB | Emerald #10B981 | Violet #7C3AED
+   Matched to CodeCrafters.png Brand Palette:
+   Teal Mint #28D09E/#0B9671 | Ocean Blue #1868D8 | Saffron #E88840 | Coral #F06050
    ========================================================================== */
 
 :root {
-  --navy-950: #090e1a;
+  --navy-950: #09101d;
   --navy-900: #0f172a;
   --navy-800: #1e293b;
   --navy-700: #334155;
@@ -16,20 +17,29 @@
   --slate-100: #f1f5f9;
   --slate-50: #f8fafc;
 
-  --blue-600: #2563eb;
-  --blue-700: #1d4ed8;
-  --blue-50: #eff6ff;
+  /* Matched to CodeCrafters.png Bottom-Right Blue */
+  --blue-600: #1868d8;
+  --blue-700: #1254b5;
+  --blue-50: #edf4ff;
 
-  --emerald-600: #059669;
-  --emerald-500: #10b981;
-  --emerald-50: #ecfdf5;
+  /* Matched to CodeCrafters.png Top-Left Mint Teal */
+  --emerald-600: #0b9671;
+  --emerald-500: #28d09e;
+  --emerald-50: #e8fbf5;
+
+  /* Matched to CodeCrafters.png Top-Right Saffron Orange */
+  --orange-600: #c75f18;
+  --orange-500: #e88840;
+  --orange-50: #fff4ec;
+
+  /* Matched to CodeCrafters.png Bottom-Left Coral Red */
+  --red-600: #d94638;
+  --red-500: #f06050;
+  --red-50: #fef1ef;
 
   --violet-600: #7c3aed;
   --violet-400: #a78bfa;
   --violet-tint: rgba(124, 58, 237, 0.16);
-
-  --red-600: #dc2626;
-  --red-50: #fef2f2;
 
   --bg-page: #ffffff;
   --surface-card: #ffffff;
@@ -138,7 +148,8 @@ select {
   background-color: var(--navy-950);
   color: #cbd5e1;
   font-size: 12.5px;
-  border-bottom: 1px solid var(--border-dark);
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, #28d09e 0 25%, #e88840 25% 50%, #1868d8 50% 75%, #f06050 75% 100%) 1;
 }
 
 .top-utility-inner {
@@ -268,7 +279,7 @@ select {
 }
 
 .btn-emerald:hover {
-  background-color: #047857;
+  background-color: #087a5b;
 }
 
 .btn-dark-outline {
@@ -425,10 +436,14 @@ select {
   transition: color 150ms var(--ease-out), background-color 150ms var(--ease-out);
 }
 
-.nav-link:hover,
-.nav-link.is-active {
+.nav-link:hover {
   color: var(--navy-900);
   background-color: var(--slate-100);
+}
+
+.nav-link.is-active {
+  color: var(--blue-700);
+  background-color: var(--blue-50);
 }
 
 .nav-actions {
@@ -591,6 +606,18 @@ select {
   background-color: rgba(248, 250, 252, 0.18);
 }
 
+.window-dots span:nth-child(1) {
+  background-color: var(--red-500);
+}
+
+.window-dots span:nth-child(2) {
+  background-color: var(--orange-500);
+}
+
+.window-dots span:nth-child(3) {
+  background-color: var(--emerald-500);
+}
+
 .monitor-window-title {
   font-size: 13px;
   font-weight: 500;
@@ -609,15 +636,15 @@ select {
 }
 
 .status-connected {
-  background-color: rgba(16, 185, 129, 0.16);
-  color: #34d399;
-  border: 1px solid rgba(16, 185, 129, 0.35);
+  background-color: rgba(40, 208, 158, 0.16);
+  color: var(--emerald-500);
+  border: 1px solid rgba(40, 208, 158, 0.38);
 }
 
 .status-paused {
-  background-color: rgba(217, 119, 6, 0.16);
-  color: #fbbf24;
-  border: 1px solid rgba(217, 119, 6, 0.35);
+  background-color: rgba(232, 136, 64, 0.16);
+  color: var(--orange-500);
+  border: 1px solid rgba(232, 136, 64, 0.38);
 }
 
 .pulse-dot {
@@ -629,7 +656,7 @@ select {
 }
 
 .status-paused .pulse-dot {
-  background-color: #fbbf24;
+  background-color: var(--orange-500);
   animation: none;
 }
 
@@ -661,8 +688,8 @@ select {
 .mono-label {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: #60a5fa;
-  background-color: rgba(37, 99, 235, 0.18);
+  color: #6ea8ff;
+  background-color: rgba(24, 104, 216, 0.22);
   padding: 2px 6px;
   border-radius: 4px;
 }
@@ -784,18 +811,18 @@ select {
 }
 
 .flag-normal {
-  background-color: rgba(16, 185, 129, 0.14);
-  color: #34d399;
+  background-color: rgba(40, 208, 158, 0.14);
+  color: #28d09e;
 }
 
 .flag-high {
-  background-color: rgba(239, 68, 68, 0.18);
-  color: #fca5a5;
+  background-color: rgba(240, 96, 80, 0.18);
+  color: #ff8a7d;
 }
 
 .flag-low {
-  background-color: rgba(245, 158, 11, 0.18);
-  color: #fcd34d;
+  background-color: rgba(232, 136, 64, 0.2);
+  color: #f6ad6d;
 }
 
 .packet-stream-box {
@@ -833,7 +860,7 @@ select {
 }
 
 .packet-line .pkt-dir {
-  color: #34d399;
+  color: var(--emerald-500);
   margin-right: 6px;
 }
 
@@ -854,7 +881,7 @@ select {
 }
 
 .dispatch-status.is-sent {
-  color: #34d399;
+  color: var(--emerald-500);
   font-weight: 500;
 }
 
@@ -883,12 +910,32 @@ select {
   width: 38px;
   height: 38px;
   border-radius: var(--radius-md);
-  background-color: var(--slate-100);
+  background-color: var(--blue-50);
   color: var(--blue-700);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+}
+
+.capability-item:nth-child(1) .cap-icon {
+  background-color: var(--emerald-50);
+  color: var(--emerald-600);
+}
+
+.capability-item:nth-child(2) .cap-icon {
+  background-color: var(--blue-50);
+  color: var(--blue-600);
+}
+
+.capability-item:nth-child(3) .cap-icon {
+  background-color: var(--orange-50);
+  color: var(--orange-600);
+}
+
+.capability-item:nth-child(4) .cap-icon {
+  background-color: var(--red-50);
+  color: var(--red-600);
 }
 
 .capability-item strong {
@@ -1473,8 +1520,8 @@ select {
 .step-tag {
   font-size: 12px;
   font-weight: 500;
-  color: var(--slate-500);
-  background-color: var(--slate-100);
+  color: var(--orange-600);
+  background-color: var(--orange-50);
   padding: 3px 10px;
   border-radius: 999px;
 }
