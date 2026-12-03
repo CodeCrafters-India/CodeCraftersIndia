@@ -142,63 +142,6 @@ select {
 }
 
 /* ==========================================================================
-   Top Corporate Utility Bar
-   ========================================================================== */
-.top-utility-bar {
-  background-color: var(--navy-950);
-  color: #cbd5e1;
-  font-size: 12.5px;
-  border-bottom: 3px solid transparent;
-  border-image: linear-gradient(90deg, #28d09e 0 25%, #e88840 25% 50%, #1868d8 50% 75%, #f06050 75% 100%) 1;
-}
-
-.top-utility-inner {
-  min-height: 36px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding-block: 6px;
-}
-
-.utility-left,
-.utility-right {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
-
-.utility-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: #e2e8f0;
-}
-
-.utility-item svg {
-  color: var(--emerald-500);
-}
-
-.utility-item .mono-code {
-  color: #f8fafc;
-}
-
-.utility-sep {
-  color: var(--slate-600);
-}
-
-.utility-link {
-  color: #cbd5e1;
-  transition: color 140ms var(--ease-out);
-}
-
-.utility-link:hover {
-  color: #ffffff;
-}
-
-/* ==========================================================================
    Buttons & Badges
    ========================================================================== */
 .btn {
@@ -377,6 +320,14 @@ select {
   background-color: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-hairline);
+}
+
+.site-header::before {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #28d09e 0 25%, #e88840 25% 50%, #1868d8 50% 75%, #f06050 75% 100%);
 }
 
 .nav-inner {
@@ -2213,11 +2164,6 @@ select {
 @media (max-width: 560px) {
   .container {
     padding-inline: 16px;
-  }
-
-  .top-utility-inner {
-    justify-content: center;
-    text-align: center;
   }
 
   .capability-grid,

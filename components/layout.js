@@ -37,28 +37,6 @@
       .join("");
 
     mount.innerHTML = `
-      <div class="top-utility-bar">
-        <div class="container top-utility-inner">
-          <div class="utility-left">
-            <span class="utility-item">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <polyline points="9 12 11 14 15 10"></polyline>
-              </svg>
-              <!-- MSME Udyam registration number -->
-              Govt. of India MSME Registered (Udyam: <code class="mono-code">UDYAM-MH-32-0313215</code>)
-            </span>
-            <span class="utility-sep" aria-hidden="true">|</span>
-            <span class="utility-item">Solapur, Maharashtra</span>
-          </div>
-          <div class="utility-right">
-            <a href="tel:+917744042203" class="utility-link">+91 77440 42203</a>
-            <span class="utility-sep" aria-hidden="true">•</span>
-            <a href="mailto:rajkumarpatil2203@gmail.com" class="utility-link">rajkumarpatil2203@gmail.com</a>
-          </div>
-        </div>
-      </div>
-
       <header class="site-header" id="top">
         <div class="container nav-inner">
           <a href="index.html" class="brand" aria-label="CodeCraftersIndia Home">
