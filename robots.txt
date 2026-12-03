@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codecrafters-india.github.io/CodeCraftersIndia/sitemap.xml
