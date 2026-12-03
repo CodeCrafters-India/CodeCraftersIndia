@@ -41,7 +41,7 @@
         <div class="container nav-inner">
           <a href="index.html" class="brand" aria-label="CodeCraftersIndia Home">
             <img src="CodeCrafters.png" alt="CodeCraftersIndia Logo" class="brand-logo" width="38" height="38" />
-            <span class="brand-name">CodeCraftersIndia</span>
+            <span class="brand-name">CodeCrafters<span class="brand-india">India</span></span>
           </a>
 
           <nav class="nav-links" aria-label="Primary Navigation">
@@ -89,7 +89,7 @@
               <div class="footer-brand">
                 <img src="CodeCrafters.png" alt="CodeCraftersIndia" class="footer-logo" width="32" height="32" />
                 <div>
-                  <strong class="footer-brand-name">CodeCraftersIndia</strong>
+                  <strong class="footer-brand-name">CodeCrafters<span class="brand-india">India</span></strong>
                   <span class="footer-brand-sub">Solapur, Maharashtra, India</span>
                 </div>
               </div>

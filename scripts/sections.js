@@ -25,15 +25,21 @@
     const hasInlineForm = Boolean(document.getElementById("demoForm"));
 
     const cardsHtml = CCI.DATA.secondaryProducts
-      .map((prod) => {
+      .map((prod, idx) => {
         const features = prod.features
           .map((item) => `<li>${ICONS.check}<span>${item}</span></li>`)
           .join("");
 
+        const isRetail = idx === 0;
+        const cardVariantClass = isRetail ? "product-card-retail" : "product-card-custom";
+        const badgeVariantClass = isRetail ? "badge-orange" : "badge-emerald";
+        const primaryBtnClass = isRetail ? "btn-orange" : "btn-primary";
+        const secondaryBtnClass = isRetail ? "btn-secondary" : "btn-emerald";
+
         const primaryBtn = prod.primaryAction
           ? `<a href="${prod.primaryAction.href}"${
               prod.primaryAction.external ? ' target="_blank" rel="noopener noreferrer"' : ""
-            } class="btn btn-primary btn-md">${prod.primaryAction.playIcon ? ICONS.play : ""}${prod.primaryAction.label}</a>`
+            } class="btn ${primaryBtnClass} btn-md">${prod.primaryAction.playIcon ? ICONS.play : ""}${prod.primaryAction.label}</a>`
           : "";
 
         let secondaryBtn = "";
@@ -42,13 +48,13 @@
           const targetHref = hasInlineForm
             ? "#contact"
             : `contact.html${preset ? `?preset=${encodeURIComponent(preset)}` : ""}`;
-          secondaryBtn = `<a href="${targetHref}" class="btn btn-secondary btn-md" data-preset="${preset}">${prod.secondaryAction.label}</a>`;
+          secondaryBtn = `<a href="${targetHref}" class="btn ${secondaryBtnClass} btn-md" data-preset="${preset}">${prod.secondaryAction.label}</a>`;
         }
 
         return `
-          <article class="card product-card" data-category="commercial">
+          <article class="card product-card ${cardVariantClass}" data-category="commercial">
             <div class="card-top-meta">
-              <span class="badge badge-blue">${prod.badge}</span>
+              <span class="badge ${badgeVariantClass}">${prod.badge}</span>
               <span class="mono-meta">${prod.meta}</span>
             </div>
             <h3 class="card-title">${prod.title}</h3>
