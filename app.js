@@ -338,6 +338,7 @@
   const productsSection = document.getElementById("products");
   const productsGrid = document.getElementById("productsGrid");
   const lanSection = document.getElementById("lan-monitor");
+  const archSection = document.getElementById("architecture");
   const ossSection = document.getElementById("open-source");
 
   filterPills.forEach((pill) => {
@@ -353,16 +354,19 @@
       if (filter === "all") {
         productsGrid?.classList.remove("is-filtered-out");
         lanSection?.classList.remove("is-filtered-out");
+        archSection?.classList.remove("is-filtered-out");
         ossSection?.classList.remove("is-filtered-out");
         if (productsSection) productsSection.style.paddingBottom = "";
       } else if (filter === "commercial") {
         productsGrid?.classList.remove("is-filtered-out");
         lanSection?.classList.remove("is-filtered-out");
+        archSection?.classList.remove("is-filtered-out");
         ossSection?.classList.add("is-filtered-out");
         if (productsSection) productsSection.style.paddingBottom = "";
       } else if (filter === "open-source") {
         productsGrid?.classList.add("is-filtered-out");
         lanSection?.classList.add("is-filtered-out");
+        archSection?.classList.add("is-filtered-out");
         ossSection?.classList.remove("is-filtered-out");
         if (productsSection) productsSection.style.paddingBottom = "32px";
       }
