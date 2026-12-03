@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Book Demo — CodeCraftersIndia</title>
+  <meta name="description" content="Book a live demo or custom consultation with CodeCraftersIndia. WhatsApp +91 77440 42203 | Email rajkumarpatil2203@gmail.com | MSME Udyam UDYAM-MH-32-0313215." />
+  <link rel="icon" href="CodeCrafters.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact">
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-banner grid-surface">
+      <div class="container page-banner-inner">
+        <div class="eyebrow-row">
+          <span class="badge badge-neutral">
+            <span class="dot dot-emerald" aria-hidden="true"></span>
+            Direct Engineering Support
+          </span>
+        </div>
+        <h1 class="page-banner-title">Book a Live Demo or Custom Consultation</h1>
+        <p class="page-banner-desc">
+          Tell us about your diagnostic lab, retail store, or custom automation requirement. We respond directly with a practical walkthrough tailored to your workflow.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact & Demo Request -->
+    <section class="section section-tinted grid-surface-subtle" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker">Direct Channels</span>
+          <h2 class="section-title">Connect With CodeCraftersIndia</h2>
+          <p class="section-desc">
+            Reach us directly on WhatsApp or Email for quick scheduling, analyzer compatibility checks, or pricing inquiries.
+          </p>
+
+          <div class="quick-contact-cards">
+            <a href="https://wa.me/917744042203?text=Hello%20CodeCraftersIndia%2C%20I%20would%20like%20to%20book%20a%20live%20demo." target="_blank" rel="noopener noreferrer" class="quick-action-card">
+              <div class="quick-icon quick-icon-emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <div>
+                <strong>Chat on WhatsApp</strong>
+                <span>+91 77440 42203 • Fastest response for demos</span>
+              </div>
+            </a>
+
+            <a href="mailto:rajkumarpatil2203@gmail.com?subject=Demo%20%26%20Automation%20Inquiry%20-%20CodeCraftersIndia" class="quick-action-card">
+              <div class="quick-icon quick-icon-blue" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <strong>Email CodeCraftersIndia</strong>
+                <span>rajkumarpatil2203@gmail.com</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="trust-meta-list">
+            <div class="location-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Serving diagnostic labs, clinics &amp; enterprises from Maharashtra, India</span>
+            </div>
+            <div class="location-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+              <span>MSME Udyam Registered: <code class="mono-code udyam-code">UDYAM-MH-32-0313215</code></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <div class="form-card-header">
+            <h3>Schedule a Product Walkthrough</h3>
+            <p>Share your setup and we will prepare a live demo tailored to your workflow.</p>
+          </div>
+          <form id="demoForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="fullName">Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Rajesh Kulkarni" autocomplete="name" required />
+                <span class="field-error" id="err-fullName"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="businessName">Business / Lab Name <span class="req">*</span></label>
+                <input type="text" id="businessName" name="businessName" placeholder="e.g. Sai Pathology Lab" autocomplete="organization" required />
+                <span class="field-error" id="err-businessName"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="city">City <span class="req">*</span></label>
+                <input type="text" id="city" name="city" placeholder="e.g. Pune / Nashik / Nagpur" autocomplete="address-level2" required />
+                <span class="field-error" id="err-city"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone / WhatsApp Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +91 98230 12345" autocomplete="tel" required />
+                <span class="field-error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="automationType">What do you want to automate? <span class="req">*</span></label>
+              <select id="automationType" name="automationType" required>
+                <option value="">Select a solution</option>
+                <option value="Lab Software / LAN Monitor">Lab Software / LAN Monitor</option>
+                <option value="Billing & POS">Billing &amp; POS</option>
+                <option value="Custom Desktop/Web App">Custom Desktop/Web App</option>
+                <option value="Legacy Data Migration">Legacy Data Migration</option>
+                <option value="Open Source Collaboration">Open Source Collaboration</option>
+              </select>
+              <span class="field-error" id="err-automationType"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full">Request Free Live Demo</button>
+          </form>
+
+          <!-- Instant Confirmation State -->
+          <div class="form-confirmation" id="formConfirmation" hidden role="status" aria-live="polite">
+            <div class="confirm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Demo Request Recorded</h3>
+            <p id="confirmSummary"></p>
+            <div class="confirm-actions">
+              <a href="#" id="confirmWhatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-md">
+                Send Details on WhatsApp Now
+              </a>
+              <button type="button" class="btn btn-secondary btn-md" id="resetFormBtn">Submit Another Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <script defer src="components/layout.js"></script>
+  <script defer src="scripts/contact-form.js"></script>
+  <script defer src="scripts/main.js"></script>
+</body>
+</html>

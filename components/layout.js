@@ -5,16 +5,28 @@
 (function (CCI) {
   "use strict";
 
-  function sectionHref(isHome, hash) {
-    return isHome ? `#${hash}` : `index.html#${hash}`;
-  }
+  const NAV_ITEMS = [
+    { key: "products", label: "Products", href: "products.html" },
+    { key: "lan-monitor", label: "LAN Monitor USP", href: "lan-monitor.html" },
+    { key: "open-source", label: "Open Source", href: "open-source.html" },
+    { key: "services", label: "Services", href: "services.html" },
+    { key: "about", label: "About Us", href: "about.html" },
+    { key: "contact", label: "Contact", href: "contact.html" }
+  ];
 
   function renderHeader(page) {
     const mount = document.getElementById("siteHeaderMount");
     if (!mount) return;
 
-    const isHome = page === "home";
-    const isAbout = page === "about";
+    const desktopLinks = NAV_ITEMS.map(
+      (item) =>
+        `<a href="${item.href}" class="nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
+    ).join("");
+
+    const mobileLinks = NAV_ITEMS.map(
+      (item) =>
+        `<a href="${item.href}" class="mobile-nav-link${page === item.key ? " is-active" : ""}">${item.label}</a>`
+    ).join("");
 
     mount.innerHTML = `
       <div class="top-utility-bar">
@@ -40,25 +52,20 @@
 
       <header class="site-header" id="top">
         <div class="container nav-inner">
-          <a href="${isHome ? "#top" : "index.html"}" class="brand" aria-label="CodeCraftersIndia Home">
+          <a href="index.html" class="brand" aria-label="CodeCraftersIndia Home">
             <img src="CodeCrafters.png" alt="CodeCraftersIndia Logo" class="brand-logo" width="38" height="38" />
             <span class="brand-name">CodeCraftersIndia</span>
           </a>
 
           <nav class="nav-links" aria-label="Primary Navigation">
-            <a href="${sectionHref(isHome, "products")}" class="nav-link">Products</a>
-            <a href="${sectionHref(isHome, "lan-monitor")}" class="nav-link">LAN Monitor USP</a>
-            <a href="${sectionHref(isHome, "open-source")}" class="nav-link">Open Source</a>
-            <a href="${sectionHref(isHome, "services")}" class="nav-link">Services</a>
-            <a href="about.html" class="nav-link${isAbout ? " is-active" : ""}">About Us</a>
-            <a href="${sectionHref(isHome, "contact")}" class="nav-link">Contact</a>
+            ${desktopLinks}
           </nav>
 
           <div class="nav-actions">
             <a href="https://wa.me/917744042203?text=Hello%20CodeCraftersIndia%2C%20I%20would%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm nav-wa-btn">
               WhatsApp
             </a>
-            <a href="${sectionHref(isHome, "contact")}" class="btn btn-primary btn-sm">Book a Free Demo</a>
+            <a href="contact.html" class="btn btn-primary btn-sm">Book a Free Demo</a>
             <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="4" y1="6" x2="20" y2="6"></line>
@@ -71,13 +78,8 @@
 
         <div class="mobile-nav" id="mobileNav" hidden>
           <div class="container mobile-nav-inner">
-            <a href="${sectionHref(isHome, "products")}" class="mobile-nav-link">Products</a>
-            <a href="${sectionHref(isHome, "lan-monitor")}" class="mobile-nav-link">LAN Monitor USP</a>
-            <a href="${sectionHref(isHome, "open-source")}" class="mobile-nav-link">Open Source</a>
-            <a href="${sectionHref(isHome, "services")}" class="mobile-nav-link">Services</a>
-            <a href="about.html" class="mobile-nav-link${isAbout ? " is-active" : ""}">About Us</a>
-            <a href="${sectionHref(isHome, "contact")}" class="mobile-nav-link">Contact</a>
-            <a href="${sectionHref(isHome, "contact")}" class="btn btn-primary btn-full">Book a Free Demo</a>
+            ${mobileLinks}
+            <a href="contact.html" class="btn btn-primary btn-full">Book a Free Demo</a>
           </div>
         </div>
       </header>
@@ -86,11 +88,9 @@
     initMobileNav();
   }
 
-  function renderFooter(page) {
+  function renderFooter() {
     const mount = document.getElementById("siteFooterMount");
     if (!mount) return;
-
-    const isHome = page === "home";
 
     mount.innerHTML = `
       <footer class="site-footer">
@@ -116,16 +116,17 @@
             <div class="footer-col">
               <h4>Commercial Solutions</h4>
               <ul>
-                <li><a href="${sectionHref(isHome, "products")}">RK LabCore (Lab Software)</a></li>
-                <li><a href="${sectionHref(isHome, "lan-monitor")}">LAN Monitor USP</a></li>
+                <li><a href="products.html">Products Overview</a></li>
+                <li><a href="lan-monitor.html">LAN Monitor USP</a></li>
                 <li><a href="https://play.google.com/store/apps/details?id=com.codecraftersindia.ebilling" target="_blank" rel="noopener noreferrer">e-Billing &amp; POS (Google Play)</a></li>
-                <li><a href="${sectionHref(isHome, "products")}">Custom AI &amp; Automation</a></li>
+                <li><a href="services.html">Implementation &amp; Services</a></li>
               </ul>
             </div>
 
             <div class="footer-col">
               <h4>Open Source</h4>
               <ul>
+                <li><a href="open-source.html">Open Source Overview</a></li>
                 <li><a href="https://github.com/Rajkumsr/Soniq-Max" target="_blank" rel="noopener noreferrer">Soniq Max</a></li>
                 <li><a href="https://github.com/Rajkumsr/WindowsOptimizationSoftware" target="_blank" rel="noopener noreferrer">WindowsOptimizer</a></li>
                 <li><a href="https://github.com/CodeCrafters-India" target="_blank" rel="noopener noreferrer">CodeCrafters-India Org</a></li>
@@ -138,7 +139,7 @@
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="https://wa.me/917744042203" target="_blank" rel="noopener noreferrer">WhatsApp: +91 77440 42203</a></li>
                 <li><a href="mailto:rajkumarpatil2203@gmail.com">rajkumarpatil2203@gmail.com</a></li>
-                <li><a href="${sectionHref(isHome, "contact")}">Book a Free Demo</a></li>
+                <li><a href="contact.html">Book a Free Demo</a></li>
               </ul>
             </div>
           </div>
@@ -182,6 +183,6 @@
   CCI.initLayout = function () {
     const page = document.body.getAttribute("data-page") || "home";
     renderHeader(page);
-    renderFooter(page);
+    renderFooter();
   };
 })((window.CCI = window.CCI || {}));

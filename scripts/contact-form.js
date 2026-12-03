@@ -7,6 +7,16 @@
 
   CCI.initContactForm = function () {
     const automationSelect = document.getElementById("automationType");
+
+    // Pre-fill dropdown from ?preset=... query parameter on contact.html
+    if (automationSelect && window.location.search) {
+      const params = new URLSearchParams(window.location.search);
+      const presetParam = params.get("preset");
+      if (presetParam) {
+        automationSelect.value = presetParam;
+      }
+    }
+
     document.querySelectorAll("[data-preset]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const preset = btn.getAttribute("data-preset");

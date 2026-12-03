@@ -22,6 +22,8 @@
     const grid = document.getElementById("productsGrid");
     if (!grid || !CCI.DATA?.secondaryProducts) return;
 
+    const hasInlineForm = Boolean(document.getElementById("demoForm"));
+
     const cardsHtml = CCI.DATA.secondaryProducts
       .map((prod) => {
         const features = prod.features
@@ -34,9 +36,14 @@
             } class="btn btn-primary btn-md">${prod.primaryAction.playIcon ? ICONS.play : ""}${prod.primaryAction.label}</a>`
           : "";
 
-        const secondaryBtn = prod.secondaryAction
-          ? `<a href="${prod.secondaryAction.href}" class="btn btn-secondary btn-md" data-preset="${prod.secondaryAction.preset || ""}">${prod.secondaryAction.label}</a>`
-          : "";
+        let secondaryBtn = "";
+        if (prod.secondaryAction) {
+          const preset = prod.secondaryAction.preset || "";
+          const targetHref = hasInlineForm
+            ? "#contact"
+            : `contact.html${preset ? `?preset=${encodeURIComponent(preset)}` : ""}`;
+          secondaryBtn = `<a href="${targetHref}" class="btn btn-secondary btn-md" data-preset="${preset}">${prod.secondaryAction.label}</a>`;
+        }
 
         return `
           <article class="card product-card" data-category="commercial">
