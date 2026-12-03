@@ -477,7 +477,7 @@
       const waText = encodeURIComponent(
         `Hello CodeCraftersIndia, I am ${fullName} from ${businessName} (${city}). I would like a live demo for: ${automationType}. Contact: ${phone}`
       );
-      confirmWhatsappLink.href = `https://wa.me/919999999999?text=${waText}`;
+      confirmWhatsappLink.href = `https://wa.me/917744042203?text=${waText}`;
 
       demoForm.hidden = true;
       formConfirmation.hidden = false;
